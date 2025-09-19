@@ -1,0 +1,6 @@
+@FinalAssessment_EmployeeAPI_HostAddress = http://localhost:5093
+
+GET {{FinalAssessment_EmployeeAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
